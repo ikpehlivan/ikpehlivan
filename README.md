@@ -1,83 +1,102 @@
-<!-- =========================
-     PROFILE README (Modern)
-     ========================= -->
-
 <div align="center">
 
 # İlteriş Kaan Pehlivan
-**Offensive Security Researcher · Penetration Tester**
 
-<p>
-  <a href="https://www.linkedin.com/in/ilteris-kaan-pehlivan"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"></a>
-  <a href="https://github.com/ikpehlivan"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-111?style=flat&logo=github&logoColor=white"></a>
-  <img alt="Focus" src="https://img.shields.io/badge/Focus-Web%20%26%20AppSec-111?style=flat">
-  <img alt="Location" src="https://img.shields.io/badge/Location-Turkiye-111?style=flat">
-</p>
+### Offensive Security Researcher · Penetration Tester
 
-<p>
-  <sub>Building practical security tooling - from discovery to exploitation to reporting.</sub>
-</p>
+Web · API · Mobile · AI/ML security. Manual-first, automation-assisted.
 
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=flat-square)](https://www.linkedin.com/in/ilteris-kaan-pehlivan)
+[![HackerOne](https://img.shields.io/badge/HackerOne-111111?style=flat-square)](https://hackerone.com/ilterispehlivan?type=user)
+[![Medium](https://img.shields.io/badge/Medium-111111?style=flat-square)](https://medium.com/@ikpehlivan)
+[![Website](https://img.shields.io/badge/Website-111111?style=flat-square)](https://www.ilteriskaanpehlivan.com.tr/)
+![Location](https://img.shields.io/badge/T%C3%BCrkiye-444444?style=flat-square)
+
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="terminal.svg" width="720" alt="whoami" />
 </div>
 
 ---
 
-## What I do
-- Web & API security testing (manual-first, automation-assisted)
-- Mobile security (Android/iOS) & traffic instrumentation
-- Secure code review & vulnerability research
-- PoC development and reproducible reporting
+## Focus
+
+| | |
+|:--|:--|
+| **Web & API** | Business logic, authz, injection, token and session flaws |
+| **Mobile** | Android / iOS testing, deep links, traffic instrumentation |
+| **AI / ML** | LLM and ML application security testing |
+| **Research** | Secure code review, vulnerability research, PoC development |
+
+## Recognition
+
+| | |
+|:--|:--|
+| **6 CVEs** | Publicly disclosed vulnerabilities |
+| **HackerOne** | Active researcher, web and mobile |
+| **Certifications** | `eWPTXv2` · `BSCP` · `eMAPT` · `C-AI/MLPen` |
+
+## Toolbox
+
+| | |
+|:--|:--|
+| **Languages** | Python · Go · Bash |
+| **Offensive** | Burp Suite · Metasploit · Cobalt Strike · PowerShell Empire |
+| **Ops** | Docker · AWS · Kali / Parrot / BlackArch |
 
 ---
 
-## Core Stack
-- **Languages:** · Python · Bash · Go  
-- **Tooling:** · Burp Suite · Metasploit · Cobalt Strike · Powershell Empire
-- **Ops:** Docker · AWS · Kali/Parrot/BlackArch  
+## Open-source tooling
+
+<details open>
+<summary><b>Web & Application Security</b></summary>
+
+<br/>
+
+| Project | What it does |
+|:--|:--|
+| [**XSS Payload Forge**](https://github.com/ikpehlivan/xss-payload-forge) | Context-aware XSS payload generation |
+| [**DOM XSS Detector**](https://github.com/ikpehlivan/dom-xss-detector) | Static and dynamic DOM XSS analysis |
+| [**JWT Analyzer**](https://github.com/ikpehlivan/jwt-analyzer) | Deep analysis and auditing of JSON Web Tokens |
+| [**Deser Risk Analyzer**](https://github.com/ikpehlivan/deser-risk-analyzer) | Static analysis for insecure deserialization patterns |
+| [**Mini Web Security Scanner**](https://github.com/ikpehlivan/mini-web-security-scanner) | Lightweight vulnerability detection engine |
+
+</details>
+
+<details open>
+<summary><b>Mobile Security</b></summary>
+
+<br/>
+
+| Project | What it does |
+|:--|:--|
+| [**Android Deep Link Inquisitor**](https://github.com/ikpehlivan/Andro-Deep-Link-Inquisitor) | Discovery and security analysis of Deep Links and App Links |
+
+</details>
+
+<details open>
+<summary><b>Infrastructure & Adversary Emulation</b></summary>
+
+<br/>
+
+| Project | What it does |
+|:--|:--|
+| [**AD Misconfiguration Scanner**](https://github.com/ikpehlivan/ad-misconfig-scanner) | Active Directory enumeration and misconfiguration detection |
+| [**Go C2 Beacon**](https://github.com/ikpehlivan/Go-C2-Beacon) | Adversary-emulation C2 for authorized engagements only |
+
+</details>
 
 ---
 
-## Certifications
-- eMAPT (Mobile Application Penetration Tester)
-- eWPTXv2 (Web Application Penetration Tester eXtreme)
-- C-AI/MLPen (The Certified AI/ML Pentester)
-- BSCP (The Burp Suite Certified Practitioner)
-
----
-
-## Featured Projects
-> A small, curated selection.
-
-- **XSS Payload Forge** - advanced payload generation for diverse contexts  
-  `Repo:` https://github.com/ikpehlivan/xss-payload-forge
-
-- **JWT Analyzer** - deep analysis & auditing for JSON Web Tokens  
-  `Repo:` https://github.com/ikpehlivan/jwt-analyzer
-
-- **Mini Web Security Scanner** - lightweight vuln detection engine  
-  `Repo:` https://github.com/ikpehlivan/mini-web-security-scanner
-
-- **Deser Risk Analyzer** - static analysis for insecure deserialization patterns  
-  `Repo:` https://github.com/ikpehlivan/deser-risk-analyzer
-
-- **DOM XSS Detector** - static/dynamic analysis for DOM XSS  
-  `Repo:` https://github.com/ikpehlivan/dom-xss-detector
-
-- **Active Directory Misconfiguration Scanner** - AD enumeration & misconfiguration detection  
-  `Repo:` https://github.com/ikpehlivan/ad-misconfig-scanner
-
-- **C2 Beacon** - stealth-focused Command & Control (C2) framework  
-  `Repo:` https://github.com/ikpehlivan/Go-C2-Beacon
-
-- **Android Deep Link Inquisitor** - discovery and security analysis of Deep Links and App Links  
-  `Repo:` https://github.com/ikpehlivan/Andro-Deep-Link-Inquisitor
-
----
-
-## Notes
-- I follow responsible disclosure and do not share exploit code for real-world harm.
-- Prefer reproducible findings with clear impact + remediation guidance.
+> [!NOTE]
+> I follow responsible disclosure and do not share exploit code for real-world harm.
+> Tools in these repositories are intended for authorized testing only.
 
 <div align="center">
-  <sub>Let’s connect: <a href="https://www.linkedin.com/in/ilteris-kaan-pehlivan">LinkedIn</a></sub>
+<sub>Let's connect on <a href="https://www.linkedin.com/in/ilteris-kaan-pehlivan">LinkedIn</a></sub>
 </div>
