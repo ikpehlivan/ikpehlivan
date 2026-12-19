@@ -76,6 +76,7 @@ Web · API · Mobile · AI/ML security. Manual-first, automation-assisted.
 
 | Project | What it does |
 |:--|:--|
+| [**LayerLab**](https://github.com/ikpehlivan/layerlab) | Layered Android defense lab: SSL pinning, root, emulator and Frida detection, plus a chained Frida bypass walkthrough |
 | [**Android Deep Link Inquisitor**](https://github.com/ikpehlivan/Andro-Deep-Link-Inquisitor) | Discovery and security analysis of Deep Links and App Links |
 
 </details>
