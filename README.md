@@ -66,6 +66,7 @@ Web · API · Mobile · AI/ML security. Manual-first, automation-assisted.
 | [**JWT Analyzer**](https://github.com/ikpehlivan/jwt-analyzer) | Deep analysis and auditing of JSON Web Tokens |
 | [**Deser Risk Analyzer**](https://github.com/ikpehlivan/deser-risk-analyzer) | Static analysis for insecure deserialization patterns |
 | [**Mini Web Security Scanner**](https://github.com/ikpehlivan/mini-web-security-scanner) | Lightweight vulnerability detection engine |
+| [**REST Path Pollution Finder**](https://github.com/ikpehlivan/rest-path-pollution-finder) | Burp extension that finds parameters ending up in server-side API paths |
 
 </details>
 
