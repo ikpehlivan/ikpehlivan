@@ -46,7 +46,7 @@ Web · API · Mobile · AI/ML security. Manual-first, automation-assisted.
 
 | | |
 |:--|:--|
-| **Languages** | Python · Go · Bash |
+| **Languages** | Python · Go · Bash · Java |
 | **Offensive** | Burp Suite · Metasploit · Cobalt Strike · PowerShell Empire |
 | **Ops** | Docker · AWS · Kali / Parrot / BlackArch |
 
